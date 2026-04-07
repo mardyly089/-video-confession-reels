@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Output / cache
+.cache/
+videos/
+batch_videos/
+.claude/
+
+# User inputs (add your own, don't commit)
+input_images/*
+!input_images/.gitkeep
+music/*
+!music/.gitkeep
+
+# OS
+Thumbs.db
+.DS_Store
